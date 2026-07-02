@@ -1,4 +1,2 @@
 # sujitprasad-18
-This is my fourth Repository.
-
-My father is my Idol.
+This is my fourth Repository.Author - Sujit Prasad
